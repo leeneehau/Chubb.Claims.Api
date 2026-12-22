@@ -1,5 +1,12 @@
 # Chubb.Claims.Api
 
+## Product context
+Chubb APAC processes motor and property claims across six markets. The current process is fragmented: claimants submit claims by phone or email and have limited visibility into progress. Claims staff manage work using shared inboxes and spreadsheets, while managers lack a consolidated view of outstanding claims and liability exposure.
+The platform should support these user journeys:
+- **Claimants:** Report an incident, track a claim, provide requested information, and receive a decision.
+- **Claims staff:** Pick up incoming claims, review and assess them, progress them toward settlement or rejection, and view team workload and performance.
+- **Managers:** View outstanding claims and liability exposure.
+
 ## Project
 - ASP.NET Core Web API targeting .NET 8 (`net8.0`), with nullable reference types and implicit usings enabled.
 - Keep changes scoped to this project unless the task requires updates elsewhere.
